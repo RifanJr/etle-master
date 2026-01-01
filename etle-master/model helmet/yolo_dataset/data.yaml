@@ -1,0 +1,4 @@
+path: c:/Users/rifan/Downloads/etle-master/etle-master/model helmet/yolo_dataset
+train: images/train
+val: images/val
+names: ['With Helmet', 'Without Helmet']

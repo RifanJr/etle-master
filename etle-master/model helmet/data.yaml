@@ -1,0 +1,5 @@
+path: c:/Users/rifan/Downloads/etle-master/etle-master/model helmet/datasets
+train: images/train
+val: images/val
+nc: 2
+names: ['With Helmet', 'Without Helmet']
